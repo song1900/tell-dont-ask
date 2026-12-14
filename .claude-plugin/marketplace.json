@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tell-dont-ask",
+  "description": "Always-on object-oriented placement rules for coding agents.",
+  "owner": {
+    "name": "Woojin Song",
+    "url": "https://github.com/song1900"
+  },
+  "plugins": [
+    {
+      "name": "tell-dont-ask",
+      "description": "Always-on object-oriented placement rules for coding agents. Behavior lives with the data it uses, objects guard their own state, and code moves instead of growing new layers.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}
