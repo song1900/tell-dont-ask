@@ -1,6 +1,6 @@
 ---
 description: The total and discount land on Order instead of in the view model.
-tags: [design]
+tags: [design, swift]
 max_turns: 2
 disallowed_tools: [Agent]
 ---

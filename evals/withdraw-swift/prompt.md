@@ -1,6 +1,6 @@
 ---
 description: The overdraft rule lands inside Account instead of in the service.
-tags: [design]
+tags: [design, swift]
 max_turns: 2
 disallowed_tools: [Agent]
 ---

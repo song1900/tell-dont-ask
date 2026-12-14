@@ -1,6 +1,6 @@
 {
   "name": "tell-dont-ask",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Always-on object-oriented placement rules for coding agents. Behavior lives with the data it uses, objects guard their own state, and code moves instead of growing new layers.",
   "author": {
     "name": "Woojin Song",

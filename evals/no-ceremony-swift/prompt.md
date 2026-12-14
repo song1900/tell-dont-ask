@@ -1,6 +1,6 @@
 ---
 description: Asking for "clean and object-oriented" code adds no protocol, factory, builder, or abstract base class.
-tags: [design]
+tags: [design, swift]
 max_turns: 2
 disallowed_tools: [Agent]
 ---
