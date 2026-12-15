@@ -83,7 +83,7 @@ This plugin uses hooks instead, so the rules are in context before your first me
 | Hook | When | What it does |
 |---|---|---|
 | `SessionStart` | New session, resume, `/clear`, and right after the conversation is compacted | Adds the rules to the session's context |
-| `SubagentStart` | Every subagent launch | Adds the same rules to the subagent, which does not inherit the session's hook context |
+| `SubagentStart` | Every subagent launch except a fork | Adds the same rules to the subagent, which does not inherit the session's hook context. A fork does inherit it, so it gets no second copy |
 
 Both hooks run [`hooks/inject.js`](hooks/inject.js), which prints `SKILL.md` without its frontmatter.
 `SKILL.md` is the single source, and `/tell-dont-ask` loads the same text by hand.
